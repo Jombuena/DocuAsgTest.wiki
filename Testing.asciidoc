@@ -1,17 +1,25 @@
-Testing and BranchGit
+# Welcome to the testing documentation page
 
-TESTING
-For testing we are going to deploy in Docker, this Docker it’s only for local testing. In Pre and production we have real instances of the Data Base.
+*version 1.0*
+
+## What are you going to use?
+
+- Docker link:Docker[https://docs.docker.com/]
+- H2 link:H2[http://www.h2database.com/html/main.html]
 
 To convert a user story into a unity test.
 For example, handling what we were doing those past days, we can see that the app must do an automatic adjustment, we have the explanation in the functional document, and then we can see in the technical details we can find some scenarios described by the user that tells us what that functionality must do for the task to be completed, (on a demand, if the user do any action then an event occurs).
 This same functionality is going to be transmitted to the specific use-case. Here in Capgemini we use the Cobigen tool, which helps us to generate the component structure and every services user case. If it’s not going to be very complex you can store all in the global implementation. 
 A use case X will do its own functionality, so for testing we are going to call the X service and check that the data is correct over our testing data base. 
 Into the testing database we have some scripts with testing inserts, this way we can handle the testing data and execute it waiting the program to behave the same way like the user case description, or at least the app performs as we expected. Essentially we transcribe the user case into code.
+
 USE CASE EXAMPLE
 As a <kind of user>, I want <some goal> so that <some reason>
+
 A new user, which I want to log in so that he can navigate through the site.
+
 Here we use two separate databases:
+
 H2 for testing and Postgre for the production.
 -	H2  =  You insert the definition of the table that you need, and in your instance you will see that the data base definition is up and online. Then test the code you want to check, this procedure is one for each execution.
 -	Postgre = You are going to use this no matter what for the development. Inasmuch we are going to use this you have to create properly your database scripts. This is not good for testing in compilation because you have it in remote and data does not synchronize the tables of our coworkers and the app can complain about this point.
