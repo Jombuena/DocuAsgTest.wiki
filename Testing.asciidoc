@@ -28,7 +28,7 @@ Into the testing database we have some scripts with testing inserts, this way we
 USE CASE EXAMPLE
 As a <kind of user>, I want <some goal> so that <some reason>
 
-A new user, which I want to log in so that he can navigate through the site.
+As ~new~ ~user~, which I want to ~log~ ~in~ so that ~he~ ~can~ ~navigate~ ~through~ ~the~ ~site~.
 
 Here we use two separate databases:
 
