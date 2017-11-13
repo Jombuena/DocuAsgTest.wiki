@@ -29,19 +29,21 @@ Here in Capgemini we use the *Cobigen* tool, this helps us to generate the compo
 ## Testing the use case 
 
 A use case X will do its own functionality, so for testing we are going to call the X service and check that the data is correct in our testing data base. 
-Into the testing database we have some scripts with testing inserts, this way we can handle the testing data and execute it waiting the program to behave the same way like the user case description, or at least the app performs as we expected. Essentially we transcribe the user case into code.
 
-To convert a user story into a unity test.
+Into the testing database we have some testing scripts with inserts, this way we can handle the testing data and execute it, waiting the program to behave the same way like the user case describes, or at least the program perform the code as we expected. Essentially we transcribe the user case into code.
 
-Here we use two separate databases:
+## To convert a user story into a unity test.
 
-H2 for testing and Postgre for the production.
--	H2  =  You insert the definition of the table that you need, and in your instance you will see that the data base definition is up and online. Then test the code you want to check, this procedure is one for each execution.
--	Postgre = You are going to use this no matter what for the development. Inasmuch we are going to use this you have to create properly your database scripts. This is not good for testing in compilation because you have it in remote and data does not synchronize the tables of our coworkers and the app can complain about this point.
+Let's use the databases mentioned before:
 
-First of all we are going to do our primary tests ALWAYS in local (using H2 remember this). 
-Then if no error appears we can merge our branch into develop. Now it’s time to check that develop in local compiles all the tests. If all the tests are correct, let’s push the code. We always keep the develop working and the tests running. 
-Remember this, never push to develop any code that is not verified correctly before or that does not compile.
+* *H2:* You insert the definition of the table that you need, and in your instance you will see that the database definition is up and online. Then test the code you want to check, this procedure is one for each execution. This database is focused on testing
+
+* *Postgre:* You are going to use this no matter what for the development. Inasmuch we are going to use this you have to create properly your database scripts. This is not good for testing in compilation because you have it in remote and data does not synchronize the tables of our coworkers and the app can complain about this point. This database is focused on production.
+
+First of all we are going to do our primary tests *ALWAYS* in local. 
+Then if no error appears we can merge our branch into develop. Now it’s time to check that develop in local compiles all the tests. 
+If all the tests are correct, let’s push the code. We always keep the develop working and the tests running. 
+Remember this, _never push to develop any code that is not verified correctly before or that does not compile_.
 You as a newcomer must create the habit to launch the tests, that’s their main purpose, trying to avoid the push of a new functionality break an old one that we had already tested and pushed.
 The testing part it is separated in the Test Plan.
 
