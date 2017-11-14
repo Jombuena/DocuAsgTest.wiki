@@ -6,12 +6,12 @@
 - link:http://www.h2database.com/html/main.html[H2]
 
 ### Components and services
-- Cobigen link:Cobigen[https://github.com/devonfw/tools-cobigen/wiki]
+- link:https://github.com/devonfw/tools-cobigen/wiki[Cobigen]
 
 ## What is a user story?
 
 Based on wikipedia a *user story* is an informal, natural language description of one or more features of a software system. Depending on the project, user stories may be written by various stakeholders including clients, users, managers or development team members.
-For further information visit link:[https://en.wikipedia.org/wiki/User_story]
+For further information visit link:https://en.wikipedia.org/wiki/User_story[user story]
 
 For example an app must do an automatic adjustment, we have the explanation in the functional document, and then we can see in the technical details that we can find some scenarios described by the user that tells us what that functionality must do for the task to be completed (on a demand, if the user do any action then an event occurs).
 
