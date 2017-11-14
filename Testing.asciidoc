@@ -1,4 +1,4 @@
-# Welcome to the testing documentation page
+# Testing documentation page
 
 ## What are you going to use?
 ### DataBases
