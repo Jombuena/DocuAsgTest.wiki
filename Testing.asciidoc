@@ -1,7 +1,5 @@
 # Welcome to the testing documentation page
 
-*version 1.0*
-
 ## What are you going to use?
 ### DataBases
 - Docker link:Docker[https://docs.docker.com/]
@@ -38,17 +36,21 @@ Let's use the databases mentioned before:
 
 * *H2:* You insert the definition of the table that you need, and in your instance you will see that the database definition is up and online. Then test the code you want to check, this procedure is one for each execution. This database is focused on testing
 
-* *Postgre:* You are going to use this no matter what for the development. Inasmuch we are going to use this you have to create properly your database scripts. This is not good for testing in compilation because you have it in remote and data does not synchronize the tables of our coworkers and the app can complain about this point. This database is focused on production.
+* *Postgre:* You are going to use this for the development. Inasmuch we are going to use this you have to create properly your database scripts. Postgre its not a good idea for testing in compilation because you have the DB in remote and data will not synchronize the tables of our coworkers and the app can complain about this. This database is focused on production.
 
-First of all we are going to do our primary tests *ALWAYS* in local. 
-Then if no error appears we can merge our branch into develop. Now it’s time to check that develop in local compiles all the tests. 
+## Local Tests
+### First of all we are going to do our primary tests *always* in local. 
+
+If error do not occurs we can merge our branch into develop. Now it’s time to check that develop in local passes the tests.
+ 
 If all the tests are correct, let’s push the code. We always keep the develop working and the tests running. 
-Remember this, _never push to develop any code that is not verified correctly before or that does not compile_.
-You as a newcomer must create the habit to launch the tests, that’s their main purpose, trying to avoid the push of a new functionality break an old one that we had already tested and pushed.
+Remember this, _*never push to develop any code that is not verified correctly before or that does not compile*_.
+As newcomer you must create the habit to launch the tests, that’s their main purpose, trying to avoid the push of a new functionality break an old one that we had already tested and pushed.
 The testing part it is separated in the Test Plan.
 
-Your coworker in charge of the tests will pick a task and try to prove that the user-case is working as intended. Then the tester will create all the possible scenarios into an Excel with the inputs, outputs, and tests. For example a scenario can have 10 different combinations, then the tester creates all the implementations for each one of the cases. Apart from the AXShare we must have the test plan, this one executed by the testers and the users inside the UAT environment (User Acceptance Testing).
+Your coworker in charge of the tests will pick a task and try to prove that the user-case is working as intended. Then the tester will create all the possible scenarios into an Excel with the inputs, outputs, and tests. 
 
+For example a scenario can have 10 different combinations, then the tester creates all the implementations for each one of the cases. Apart from the AXShare link:[https://www.axure.com/support/reference/axure-share-basics] we must have the test plan, this one executed by the testers and the users inside the UATlink:[https://en.wikipedia.org/wiki/Acceptance_testing#User_acceptance_testing]
 When you consider that you have finished your task, call the tester (if he/she is not occupied testing) and check together if the functionality is working properly or not in your machine.
 Remember this, if the tester does not go by your side to execute the tests you cannot merge. 
 If everything is ok, proceed to merge and deploy into develop environment and start the testing process there, this way we solve some sort of errors.
