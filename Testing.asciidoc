@@ -56,6 +56,8 @@ For example a scenario can have 10 different combinations, then the tester creat
 When you consider that you have finished your task, call the tester and check together if the functionality is working properly or not in your machine.
 If tests, proceed to merge and deploy into develop environment and start the testing process there again, this way we solve some sort of errors.
 
+### Testing procedure
+
 Work in our functionality branch -> Test for the OK -> merge to develop -> push the code.
 
 If you are in a team that is implementing so much code, many bugs can appear or the code can overlap with others code. Maybe local testing is excessive, but keep in mind that many functionalities must be well prepared and if you don’t have a global and particular version of what do you have to do with *it's going to be hard to find some bugs*.
