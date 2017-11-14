@@ -24,7 +24,7 @@ As a <kind of user>, I want <some goal> so that <some reason>
 As *new user*, which I want to *login* so that *he can navigate through the site*.
 
 This same functionality is going to be transmitted to the specific use case.
-Here in Capgemini we use the *Cobigen* tool, this helps us to generate the component structure and every service of the user case.
+Here in Capgemini we use the *Cobigen* tool, this help us to generate the component structure and every service of the user case.
 
 ## Testing the use case 
 
