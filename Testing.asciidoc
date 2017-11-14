@@ -39,12 +39,13 @@ Let's use the databases mentioned before:
 * *Postgre:* You are going to use this for the development. Inasmuch we are going to use this you have to create properly your database scripts. Postgre its not a good idea for testing in compilation because you have the DB in remote and data will not synchronize the tables of our coworkers and the app can complain about this. This database is focused on production.
 
 ## Local Tests
-### First of all we are going to do our primary tests *always* in local. 
+### First of all we are going to do our primary tests *in local*. 
 
-If error do not occurs we can merge our branch into develop. Now it’s time to check that develop in local passes the tests.
+If no error appears we can merge our branch into develop. Now it’s time to check that develop in local passes the tests.
  
 If all the tests are correct, let’s push the code. We always keep the develop working and the tests running. 
-Remember this, _*never push to develop any code that is not verified correctly before or that does not compile*_.
+Remember _*never push to develop any code that is not verified correctly before or that does not compile*_.
+
 As newcomer you must create the habit to launch the tests, that’s their main purpose, trying to avoid the push of a new functionality break an old one that we had already tested and pushed.
 The testing part it is separated in the Test Plan.
 
