@@ -17,9 +17,11 @@ For example an app must do an automatic adjustment, we have the explanation in t
 
 ## Use case example
 
+____
 As a <kind of user>, I want <some goal> so that <some reason>
 
 As *new user*, which I want to *login* so that *he can navigate through the site*.
+____
 
 This same functionality is going to be transmitted to the specific use case.
 Here in Capgemini we use the *Cobigen* tool, this help us to generate the component structure and every service of the user case.
@@ -57,8 +59,9 @@ When you consider that you have finished your task, call the tester and check to
 If tests, proceed to merge and deploy into develop environment and start the testing process there again, this way we solve some sort of errors.
 
 ### Testing procedure
-
+____
 Work in our functionality branch -> Test for the OK -> merge to develop -> push the code.
+____
 
 If you are in a team that is implementing so much code, many bugs can appear or the code can overlap with others code. Maybe local testing is excessive, but keep in mind that many functionalities must be well prepared and if you don’t have a global and particular version of what do you have to do with *it's going to be hard to find some bugs*.
 In a project with less coworkers maybe you will do tests in another way.
