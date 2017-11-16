@@ -59,7 +59,7 @@ For example a scenario can have 10 different combinations, then the tester creat
 ____
 
 When you consider that you have finished your task, call the tester and check together if the functionality is working properly or not in your machine.
-If tests, proceed to merge and deploy into develop environment and start the testing process there again, this way we solve some sort of errors.
+If tests do not fail, proceed to merge and deploy into develop environment and start the testing process there again, this way we solve some sort of errors.
 
 ### Testing procedure
 ____
