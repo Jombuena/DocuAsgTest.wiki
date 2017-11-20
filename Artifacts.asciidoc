@@ -6,9 +6,12 @@ Is an ordered list of everything that might be needed in the product development
 
 ## *Sprint Backlog:*
 
-The Spring Backlog is a list of tasks identified by the Team to be completed during the sprint. During the dailies, the Team selects some number of product backlog items, usually in the form of user stories, and identifies the tasks necessary to complete each link:https://en.wikipedia.org/wiki/User_story[user story].
+The Spring Backlog it's a set of tasks identified by the Team to be completed during the sprint. During the dailies, the Team selects some number of product backlog items, usually in the form of user stories, and identifies the tasks necessary to complete each link:https://en.wikipedia.org/wiki/User_story[user story].
 
-## *Increment:*
+### *Increment:*
 
+Increment is the sum of all the Product Backlog items completed during a Sprint and the value of the increments of all previous Sprints. At the end of a Sprint, the new Increment must be done.
 
 ## *Sprint Burn-Down Chart:*
+
+
