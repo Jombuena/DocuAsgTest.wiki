@@ -18,12 +18,12 @@ ____
 
 * *Product owner:* The product owner is the responsible for maximizing the value of the product and the work of the Team. This sole person is in charge for managing the Product Backlog, which includes:
 
-
+----
  1 - Expressing Product Backlog items clearly.
  2 - Ordering the Product Backlog items to best achieve goals.
  3 - Optimizing the value of the work the Team performs.
  4 - Ensuring that the Product Backlog is visible, clear and shows what the Team will work on further.
-
+----
 
 As one of the Team you must respect the Product owner's decisions. No one is allowed to tell the Team to work from a different set of requirements, and the Team is not allowed to act on what anyone else says.
 
