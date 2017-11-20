@@ -30,7 +30,7 @@ The discussion will be focused in these points.
 * *Sprint Review:* At this moment we just have ended the sprint, now we must focus in these points to keep the Scrum wheel spinning.
 
 . _Check which work was accomplished and which did not._
-. _Show the task to your person in charge. Do not extend too much, it is just a simple explanation._
+. _Show the task to your person in charge. Do not extend too much, it is just a demo._
 . _Uncompleted work must not be shown._
 
 ## Artifacts
