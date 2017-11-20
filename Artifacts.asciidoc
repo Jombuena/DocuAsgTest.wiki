@@ -11,7 +11,3 @@ The Spring Backlog it's a set of tasks identified by the Team to be completed du
 ## *Increment*
 
 Increment is the sum of all the Product Backlog items completed during a Sprint and the value of the increments of all previous Sprints. At the end of a Sprint, the new Increment must be done.
-
-## *Sprint Burn-Down Chart*
-
-
