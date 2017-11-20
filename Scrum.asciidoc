@@ -1,4 +1,4 @@
-*Scrum* is the most popular agile framework, which concentrates  particularly on how to manage tasks within a team-based development environment.
+Is the most popular agile framework, which concentrates  particularly on how to manage tasks within a team-based development environment.
 
 ____
 It defines a flexible product development strategy where a development team works as a unit to reach a common goal.
