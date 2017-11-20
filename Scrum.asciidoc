@@ -15,13 +15,15 @@ Each sprint starts with a sprint planning event which is focused in identify the
 . _What are you going to do today?_
 . _Did you had any problems that make you didn't reach your goal?_
 
-The main target of these scrum dailies is that each member of the team realizes if he/she is reaching the sprint deadlines or not.
+The main target of these scrum dailies is that each member of the team realizes if he/she is reaching the sprint 
+deadlines or not.
 
 * *Sprint Planing:* At the beginning of a sprint, the scrum team discus about the spring that they are about to implement.
 The discussion will be focused in these points.
-. *Which work placed in the _backlog_ we are going to develop.*
-. *How much time we are going to spend in the selected tasks.*
-. *Identify and communicate how much work we can assume for this sprint.*
+
+. _Which work placed in the _backlog_ we are going to develop._
+. _How much time we are going to spend in the selected tasks._
+. _Identify and communicate how much work we can assume for this sprint._
 
 
 
