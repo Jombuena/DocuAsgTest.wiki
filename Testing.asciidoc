@@ -54,9 +54,9 @@ As newcomer you must create the habit to launch the tests, that’s their main p
 
 Your coworker in charge of the tests will pick a task and try to prove that the user-case is working as intended. Then the tester will create all the possible scenarios into an Excel with the inputs, outputs, and tests. 
 
-----
+____
 For example a scenario can have 10 different combinations, then the tester creates all the implementations for each one of the cases. Apart from the link:https://www.axure.com/support/reference/axure-share-basics[AXShare] we must have the test plan, this one executed by the testers and the users inside the link:https://en.wikipedia.org/wiki/Acceptance_testing#User_acceptance_testing[UAT]
-----
+____
 
 When you consider that you have finished your task, call the tester and check together if the functionality is working properly or not in your machine.
 If tests do not fail, proceed to merge and deploy into develop environment and start the testing process there again, this way we solve some sort of errors.
