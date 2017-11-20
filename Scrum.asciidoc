@@ -9,15 +9,21 @@ ____
 ## Roles
 
 * *ScrumMaster:* The ScrumMaster is the person in charge of the scrum process. He/she is responsible for.
+
+____
 . _Making the process run smoothly._
 . _avoid obstacles that may impact productivity._
 . _organizing and facilitating the critical meetings._
+____
 
 * *Product owner:* The product owner is the responsible for maximizing the value of the product and the work of the Team. This sole person is in charge for managing the Product Backlog, which includes:
+
+____
 . _Expressing Product Backlog items clearly._
 . _Ordering the Product Backlog items to best achieve goals._
 . _Optimizing the value of the work the Team performs._
 . _Ensuring that the Product Backlog is visible, clear and shows what the Team will work on further._
+____
 
 As one of the Team you must respect the Product owner's decisions. No one is allowed to tell the Team to work from a different set of requirements, and the Team is not allowed to act on what anyone else says.
 
@@ -34,22 +40,27 @@ Each sprint starts with a sprint planning event which is focused in identify the
 * *Daily scrum or Stand-up meeting:* Each day of a sprint, we are going to do a meeting with our team and talk about the situation of the sprint. These _dailies_ should happen at the same time and place every day. The main target of these scrum _dailies_ is that each member of the team realizes if he/she is reaching the sprint deadlines or not. 
 *During the meeting each member of the team will answer these three questions.*
 
+____
 . _What did you completed yesterday that contributed to the team?_
 . _What are you going to do today to contribute to the team?_
 . _Did you had any problems that make you didn't reach your sprint goal?_
+____
 
 * *Sprint Planing or Sprint scope:* At the beginning of a sprint, the scrum team discus about the spring that they are about to implement. The discussion will be focused in these points.
 
+////
 . _Which work placed in the_ *backlog* _we are going to develop._
 . _How much time we are going to spend in the selected tasks._
 . _Identify and communicate how much work we can assume for this sprint._
+////
 
 * *Sprint Review:* At this moment we just have ended the sprint, now we must focus in these points to keep the Scrum wheel spinning.
 
-. _Check which work was accomplished and which did not._
-. _Show the task to your person in charge. Do not extend too much, it is just a demo._
-. _Uncompleted work must not be shown._
-
+----
+ 1 - Check which work was accomplished and which did not.
+ 2 - Show the task to your person in charge. Do not extend too much, it is just a demo.
+ 3 - Uncompleted work must not be shown.
+----
 
 ## Artifacts
 * *Product Backlog:*
