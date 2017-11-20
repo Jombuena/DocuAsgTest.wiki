@@ -4,21 +4,23 @@ ____
 It defines a flexible product development strategy where a development team works as a unit to reach a common goal.
 ____
 
-## WorkFlow
+## Workflow.
+
+image:https://dbcms.s3.amazonaws.com/devbridgecom/bcms/image/16ded07f8edc4a0c911ae16c511ef241/ScrumBacklog.jpg[Scrum diagram]
 
 * *Sprint:* A sprint is a timeboxed effort, that is it's restricted to a specific duration. This duration is fixed in advance for each sprint and is normally between *one week and one month.*
 Each sprint starts with a sprint planning event which is focused in identify the work for the sprint and make an estimated forecast for the sprint goal. Each sprint ends with a _sprint_ _review_ and sprint retrospective, that reviews progress to show to stakeholders and identify lessons and improvements for the next sprints.
 
-* *Daily scrum or Stand-up meeting:* Each day of a sprint, we are going to do a meeting with our team and talk about the situation of the sprint. During the meeting each member of the team will answer these three questions.
+* *Daily scrum or Stand-up meeting:* Each day of a sprint, we are going to do a meeting with our team and talk about the situation of the sprint. These _dailies_ should happen at the same time and place every day. During the meeting each member of the team will answer these three questions.
 
-. _What do you did yesterday?_
-. _What are you going to do today?_
-. _Did you had any problems that make you didn't reach your goal?_
+. _What did you completed yesterday that contributed to the team?_
+. _What are you going to do today to contribute to the team?_
+. _Did you had any problems that make you didn't reach your sprint goal?_
 
-The main target of these scrum dailies is that each member of the team realizes if he/she is reaching the sprint 
+The main target of these scrum _dailies_ is that each member of the team realizes if he/she is reaching the sprint 
 deadlines or not.
 
-* *Sprint Planing:* At the beginning of a sprint, the scrum team discus about the spring that they are about to implement.
+* *Sprint Planing or Sprint scope:* At the beginning of a sprint, the scrum team discus about the spring that they are about to implement.
 The discussion will be focused in these points.
 
 . _Which work placed in the_ *backlog* _we are going to develop._
@@ -27,13 +29,9 @@ The discussion will be focused in these points.
 
 * *Sprint Review:* At this moment we just have ended the sprint, now we must focus in these points to keep the Scrum wheel spinning.
 
-. _Check which work was accomplished and which didn't._
-. _Show the task to your person in charge. Do not extend too much, it's just a simple explanation._
+. _Check which work was accomplished and which did not._
+. _Show the task to your person in charge. Do not extend too much, it is just a simple explanation._
 . _Uncompleted work must not be shown._
-
-
-image:https://dbcms.s3.amazonaws.com/devbridgecom/bcms/image/16ded07f8edc4a0c911ae16c511ef241/ScrumBacklog.jpg[Scrum diagram]
-
 
 ## Artifacts
 * *Product Backlog:*
