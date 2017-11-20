@@ -31,8 +31,6 @@ As one of the Team you must respect the Product owner's decisions. No one is all
 
 ## Workflow.
 
-image:https://dbcms.s3.amazonaws.com/devbridgecom/bcms/image/16ded07f8edc4a0c911ae16c511ef241/ScrumBacklog.jpg[Scrum diagram]
-
 * *Sprint:* A sprint is a timeboxed effort, that is it's restricted to a specific duration. This duration is fixed in advance for each sprint and is normally between *one week and one month.*
 Each sprint starts with a sprint planning event which is focused in identify the work for the sprint and make an estimated forecast for the sprint goal. Each sprint ends with a _sprint_ _review_ and sprint retrospective, that reviews progress to show to stakeholders and identify lessons and improvements for the next sprints.
 
@@ -54,6 +52,8 @@ Each sprint starts with a sprint planning event which is focused in identify the
  1 - Check which work was accomplished and which did not.
  2 - Show the task to your person in charge. Do not extend too much, it's just a demo.
  3 - Uncompleted work must not be shown.
+
+image:https://dbcms.s3.amazonaws.com/devbridgecom/bcms/image/16ded07f8edc4a0c911ae16c511ef241/ScrumBacklog.jpg[Scrum diagram]
 
 ## Tools
 * *link:https://www.atlassian.com/software/jira[Jira]*
