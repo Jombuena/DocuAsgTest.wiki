@@ -56,7 +56,7 @@ Each sprint starts with a sprint planning event which is focused in identify the
  3 - Uncompleted work must not be shown.
 
 ## Tools
-* *Jira:*
+* * link:https://www.atlassian.com/software/jira[Jira]*
 * *Trello:*
 
 ### link:https://github.com/Jombuena/DocuAsgTest/wiki/Scrum-Artifacts[Continue to Artifacts page]
