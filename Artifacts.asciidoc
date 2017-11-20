@@ -1,10 +1,12 @@
-Scrum Artifacts provide key information that the Scrum Team need to be aware of for understanding the product under development, the activities done, and the activities being planned in the project.
+Scrum Artifacts provide key information that the Team need to be aware of for understanding the product under development, the activities done, and the activities being planned in the project.
 
 ## *Product Backlog:*
 
+Is an ordered list of everything that might be needed in the product development and is the single source of requirements for any changes to be made to the product. The Product Backlog is never complete, it evolves as the product and the environment in which it will be used evolves. Is dynamic, constantly changing to identify what the product needs to be appropriate, competitive and useful.
 
 ## *Sprint Backlog:*
 
+The Spring Backlog is a list of tasks identified by the Team to be completed during the sprint. During the dailies, the Team selects some number of product backlog items, usually in the form of user stories, and identifies the tasks necessary to complete each link:https://en.wikipedia.org/wiki/User_story[user story].
 
 ## *Increment:*
 
