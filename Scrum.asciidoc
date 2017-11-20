@@ -11,9 +11,9 @@ image:https://dbcms.s3.amazonaws.com/devbridgecom/bcms/image/16ded07f8edc4a0c911
 * *Sprint:* A sprint is a timeboxed effort, that is it's restricted to a specific duration. This duration is fixed in advance for each sprint and is normally between *one week and one month.*
 Each sprint starts with a sprint planning event which is focused in identify the work for the sprint and make an estimated forecast for the sprint goal. Each sprint ends with a _sprint_ _review_ and sprint retrospective, that reviews progress to show to stakeholders and identify lessons and improvements for the next sprints.
 
-* *Daily scrum or Stand-up meeting:* Each day of a sprint, we are going to do a meeting with our team and talk about the situation of the sprint. These _dailies_ should happen at the same time and place every day. During the meeting each member of the team will answer these three questions. The main target of these scrum _dailies_ is that each member of the team realizes if he/she is reaching the sprint 
-deadlines or not.
+* *Daily scrum or Stand-up meeting:* Each day of a sprint, we are going to do a meeting with our team and talk about the situation of the sprint. These _dailies_ should happen at the same time and place every day.  The main target of these scrum _dailies_ is that each member of the team realizes if he/she is reaching the sprint deadlines or not.
 
+During the meeting each member of the team will answer these three questions.
 
 . _What did you completed yesterday that contributed to the team?_
 . _What are you going to do today to contribute to the team?_
