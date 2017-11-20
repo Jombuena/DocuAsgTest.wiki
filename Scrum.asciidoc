@@ -1,9 +1,19 @@
-# Scrum
+## What is Scrum?
+Based of Wikipedia * scrum * is a framework for managing software creation. 
+____
+It defines a flexible product development strategy where a development team works as a unit to reach a common goal
+____
 
 ## Roles
 
+
+
 ## WorkFlow
 
+
+
 ## Artifacts
+
+
 
 ## Tools
