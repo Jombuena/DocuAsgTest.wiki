@@ -3,10 +3,10 @@ Scrum Artifacts provide key information that the Scrum Team need to be aware of 
 ## *Product Backlog:*
 
 
-## *Management:*
-
-
 ## *Sprint Backlog:*
 
 
-## *Definition of Done:*
+## *Increment:*
+
+
+## *Sprint Burn-Down Chart:*
