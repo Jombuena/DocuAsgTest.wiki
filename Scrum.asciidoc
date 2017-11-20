@@ -58,3 +58,5 @@ Each sprint starts with a sprint planning event which is focused in identify the
 ## Tools
 * *Jira:*
 * *Trello:*
+
+link:https://github.com/Jombuena/DocuAsgTest/wiki/Scrum-Artifacts[Continue in the Artifacts page]
