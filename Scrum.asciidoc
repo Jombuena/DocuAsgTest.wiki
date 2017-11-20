@@ -1,5 +1,5 @@
 ## What is Scrum?
-*Scrum* is a methodology used for managing software creation.
+*Scrum* is a methodology mostly used for managing software creation.
 ____
 It defines a flexible product development strategy where a development team works as a unit to reach a common goal.
 ____
