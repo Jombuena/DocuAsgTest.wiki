@@ -55,12 +55,6 @@ Each sprint starts with a sprint planning event which is focused in identify the
  2 - Show the task to your person in charge. Do not extend too much, it's just a demo.
  3 - Uncompleted work must not be shown.
 
-## Artifacts
-* *Product Backlog:*
-* *Management:*
-* *Sprint Backlog:*
-* *Definition of Done:*
-
 ## Tools
 * *Jira:*
 * *Trello:*
