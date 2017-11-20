@@ -10,11 +10,11 @@ ____
 
 * *ScrumMaster:* The ScrumMaster is the person in charge of the scrum process. He/she is responsible for.
 
-
- 1 - Making the process run smoothly.
- 2 - Avoid obstacles that may impact productivity.
- 3 - Organizing and facilitating the critical meetings.
-
+----
+1 - Making the process run smoothly.
+2 - Avoid obstacles that may impact productivity.
+3 - Organizing and facilitating the critical meetings.
+----
 
 * *Product owner:* The product owner is the responsible for maximizing the value of the product and the work of the Team. This sole person is in charge for managing the Product Backlog, which includes:
 
