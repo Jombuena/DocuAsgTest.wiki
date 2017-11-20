@@ -58,6 +58,12 @@ image:https://dbcms.s3.amazonaws.com/devbridgecom/bcms/image/16ded07f8edc4a0c911
 * *link:https://www.atlassian.com/software/jira[Jira]*
 Jira is a proprietary link:https://en.wikipedia.org/wiki/Issue_tracking_system[issue tracking] product, developed by Atlassian.
 
+Tasks are distributed by priority:
+
+- High Priority.
+- Medium Priority.
+- Low Priority.
+
 ## Trello
 * *link:https://trello.com/home[Trello]*
 Trello is a web-based project management application that makes project collaboration easier.
