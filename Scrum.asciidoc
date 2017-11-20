@@ -67,5 +67,12 @@ Tasks are distributed by priority:
 ## Trello
 * *link:https://trello.com/home[Trello]*
 Trello is a web-based project management application that makes project collaboration easier.
+Tasks are distributed by state:
+
+- To Do.
+  - Backlog.
+  - Breakdown.
+- Doing.
+- Done.
 
 ## link:https://github.com/Jombuena/DocuAsgTest/wiki/Artifacts[Continue to Artifacts]
