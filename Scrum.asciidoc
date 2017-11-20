@@ -62,4 +62,4 @@ Jira is a proprietary link:https://en.wikipedia.org/wiki/Issue_tracking_system[i
 * *link:https://trello.com/home[Trello]*
 Trello is a web-based project management application that makes project collaboration easier.
 
-## link:https://github.com/Jombuena/DocuAsgTest/wiki/Artifacts[Continue to Artifacts page]
+## link:https://github.com/Jombuena/DocuAsgTest/wiki/Artifacts[Continue to Artifacts]
