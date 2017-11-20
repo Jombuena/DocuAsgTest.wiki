@@ -70,8 +70,8 @@ Trello is a web-based project management application that makes project collabor
 Tasks are distributed by state:
 
 - To Do.
-  - Backlog.
-  - Breakdown.
+.   - Backlog.
+.   - Breakdown.
 - Doing.
 - Done.
 
