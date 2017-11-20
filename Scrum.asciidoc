@@ -1,12 +1,10 @@
-## What is Scrum?
-
 *Scrum* is the most popular agile framework, which concentrates  particularly on how to manage tasks within a team-based development environment.
 
 ____
 It defines a flexible product development strategy where a development team works as a unit to reach a common goal.
 ____
 
-## Roles
+# Roles
 
 * *ScrumMaster:* The ScrumMaster is the person in charge of the scrum process. He/she is responsible for.
 
@@ -29,7 +27,7 @@ As one of the Team you must respect the Product owner's decisions. No one is all
 
 * *Team:* Team is self-organizing and cross-functional. Team size should be kept in the range from 5 to 9 people if possible. Team's main responsibility is deliver the product before deadline. If you have any problem please let your team know.
 
-## Workflow.
+# Workflow.
 
 * *Sprint:* A sprint is a timeboxed effort, that is it's restricted to a specific duration. This duration is fixed in advance for each sprint and is normally between *one week and one month.*
 Each sprint starts with a sprint planning event which is focused in identify the work for the sprint and make an estimated forecast for the sprint goal. Each sprint ends with a _sprint_ _review_ and sprint retrospective, that reviews progress to show to stakeholders and identify lessons and improvements for the next sprints.
@@ -55,13 +53,13 @@ Each sprint starts with a sprint planning event which is focused in identify the
 
 image:https://dbcms.s3.amazonaws.com/devbridgecom/bcms/image/16ded07f8edc4a0c911ae16c511ef241/ScrumBacklog.jpg[Scrum diagram]
 
-## Tools
-### Jira
+# Tools
+## Jira
 * *link:https://www.atlassian.com/software/jira[Jira]*
 Jira is a proprietary link:https://en.wikipedia.org/wiki/Issue_tracking_system[issue tracking] product, developed by Atlassian.
 
-### Trello
+## Trello
 * *link:https://trello.com/home[Trello]*
 Trello is a web-based project management application that makes project collaboration easier.
 
-### link:https://github.com/Jombuena/DocuAsgTest/wiki/Scrum-Artifacts[Continue to Artifacts page]
+## link:https://github.com/Jombuena/DocuAsgTest/wiki/Scrum-Artifacts[Continue to Artifacts page]
