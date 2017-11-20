@@ -30,7 +30,7 @@ As one of the Team you must respect the Product owner's decisions. No one is all
 # Workflow.
 
 * *Sprint:* A sprint is a timeboxed effort, that is it's restricted to a specific duration. This duration is fixed in advance for each sprint and is normally between *one week and one month.*
-Each sprint starts with a sprint planning event which is focused in identify the work for the sprint and make an estimated forecast for the sprint goal. Each sprint ends with a _sprint_ _review_ and sprint retrospective, that reviews progress to show to stakeholders and identify lessons and improvements for the next sprints.
+Each sprint starts with a sprint planning event which is focused in identify the work for the sprint and make an estimated forecast for the sprint goal. Each sprint ends with a _sprint_ _review_ and sprint retrospective, that reviews progress to show to link:https://www.scrumstudy.com/blog/stakeholders-in-scrum/[stakeholders] and identify lessons and improvements for the next sprints.
 
 * *Daily scrum or Stand-up meeting:* Each day of a sprint, we are going to do a meeting with our team and talk about the situation of the sprint. These _dailies_ should happen at the same time and place every day. The main target of these scrum _dailies_ is that each member of the team realizes if he/she is reaching the sprint deadlines or not. 
 *During the meeting each member of the team will answer these three questions.*
