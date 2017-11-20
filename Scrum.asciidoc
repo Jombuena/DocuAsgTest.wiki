@@ -27,7 +27,7 @@ ____
 
 As one of the Team you must respect the Product owner's decisions. No one is allowed to tell the Team to work from a different set of requirements, and the Team is not allowed to act on what anyone else says.
 
-* *Team:* The Team is self-organizing and cross-functional. Team size should be kept in the range from 5 to 9 people if possible. Fewer than 5 team members decrease interaction and results in smaller productivity gains. Having more than 9 members requires too much coordination. The Team works together closely, on a daily basis, to ensure the smooth flow of information and the quick resolution of issues. 
+* *Team:* Team is self-organizing and cross-functional. Team size should be kept in the range from 5 to 9 people if possible. Fewer than 5 team members decrease interaction and results in smaller productivity gains. Having more than 9 members requires too much coordination. The Team works together closely, on a daily basis, to ensure the smooth flow of information and the quick resolution of issues. 
 
 ## Workflow.
 
