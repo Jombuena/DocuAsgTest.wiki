@@ -22,7 +22,7 @@ ____
  1 - Expressing Product Backlog items clearly.
  2 - Ordering the Product Backlog items to best achieve goals.
  3 - Optimizing the value of the work the Team performs.
- 4 - Ensuring that the Product Backlog is visible, clear and shows what the Team will work on further.
+ 4 - Ensuring the Product Backlog is visible, clear and shows what the Team will work on further.
 ----
 
 As one of the Team you must respect the Product owner's decisions. No one is allowed to tell the Team to work from a different set of requirements, and the Team is not allowed to act on what anyone else says.
@@ -52,7 +52,7 @@ Each sprint starts with a sprint planning event which is focused in identify the
 * *Sprint Review:* At this moment we just have ended the sprint, now we must focus in these points to keep the Scrum wheel spinning.
 
  1 - Check which work was accomplished and which did not.
- 2 - Show the task to your person in charge. Do not extend too much, it is just a demo.
+ 2 - Show the task to your person in charge. Do not extend too much, it's just a demo.
  3 - Uncompleted work must not be shown.
 
 ## Artifacts
