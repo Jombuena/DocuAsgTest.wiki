@@ -1,19 +1,22 @@
 ## What is Scrum?
-Based of Wikipedia * scrum * is a framework for managing software creation. 
+*Scrum* is a methodology used for managing software creation.
 ____
-It defines a flexible product development strategy where a development team works as a unit to reach a common goal
+It defines a flexible product development strategy where a development team works as a unit to reach a common goal.
 ____
-
-## Roles
-
-
 
 ## WorkFlow
 
-
+* *Sprint:*
+* *Sprint Planing:*
+* *Daily scrum or Stand-up meeting:*
+* *Sprint Review:*
 
 ## Artifacts
-
-
+* *Product Backlog:*
+* *Management:*
+* *Sprint Backlog:*
+* *Definition of Done:*
 
 ## Tools
+* *Jira:*
+* *Trello:*
