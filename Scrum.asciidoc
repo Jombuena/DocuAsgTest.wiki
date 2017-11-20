@@ -56,7 +56,12 @@ Each sprint starts with a sprint planning event which is focused in identify the
 image:https://dbcms.s3.amazonaws.com/devbridgecom/bcms/image/16ded07f8edc4a0c911ae16c511ef241/ScrumBacklog.jpg[Scrum diagram]
 
 ## Tools
+### Jira
 * *link:https://www.atlassian.com/software/jira[Jira]*
+Jira is a proprietary link:https://en.wikipedia.org/wiki/Issue_tracking_system[issue tracking] product, developed by Atlassian.
+
+### Trello
 * *link:https://trello.com/home[Trello]*
+Trello is a web-based project management application that makes project collaboration easier.
 
 ### link:https://github.com/Jombuena/DocuAsgTest/wiki/Scrum-Artifacts[Continue to Artifacts page]
