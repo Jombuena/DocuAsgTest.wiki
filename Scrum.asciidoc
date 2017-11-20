@@ -21,14 +21,16 @@ deadlines or not.
 * *Sprint Planing:* At the beginning of a sprint, the scrum team discus about the spring that they are about to implement.
 The discussion will be focused in these points.
 
-. _Which work placed in the _backlog_ we are going to develop._
+. _Which work placed in the_ *backlog* _we are going to develop._
 . _How much time we are going to spend in the selected tasks._
 . _Identify and communicate how much work we can assume for this sprint._
 
+* *Sprint Review:* At this moment we just have ended the sprint, now we must focus in these points to keep the Scrum wheel spinning.
 
+. _Check which work was accomplished and which didn't._
+. _Show the task to your person in charge. Do not extend too much, it's just a simple explanation._
+. _Uncompleted work must not be shown._
 
-
-* *Sprint Review:*
 
 image:https://dbcms.s3.amazonaws.com/devbridgecom/bcms/image/16ded07f8edc4a0c911ae16c511ef241/ScrumBacklog.jpg[Scrum diagram]
 
