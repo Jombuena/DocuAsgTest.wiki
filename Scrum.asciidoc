@@ -51,8 +51,6 @@ Each sprint starts with a sprint planning event which is focused in identify the
  2 - Show the task to your person in charge. Do not extend too much, it's just a demo.
  3 - Uncompleted work must not be shown.
 
-image:https://dbcms.s3.amazonaws.com/devbridgecom/bcms/image/16ded07f8edc4a0c911ae16c511ef241/ScrumBacklog.jpg[Scrum diagram]
-
 # Tools
 ## Jira
 * *link:https://www.atlassian.com/software/jira[Jira]*
