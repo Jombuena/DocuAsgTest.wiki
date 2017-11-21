@@ -51,8 +51,7 @@ Each sprint starts with a sprint planning event which is focused in identify the
  2 - Show the task to your person in charge. Do not extend too much, it's just a demo.
  3 - Uncompleted work must not be shown.
 
-:image: ./res/sprintimage.jpg[Sprint]
-
+image::https://raw.githubusercontent.com/Jombuena/DocuAsgTest/master/res/SprintImage.jpg[sprint]
 # Tools
 ## Jira
 * *link:https://www.atlassian.com/software/jira[Jira]*
