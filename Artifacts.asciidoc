@@ -14,11 +14,14 @@ Increment is the sum of all the Product Backlog items completed during a Sprint 
 
 ## *Backlog Definitions*
 
-### *Meaning Differences*
+### *Understanding the Definitions*
 
 Both definitions may sound similar, yet they are essentially different:
+
 * The Definition of Ready is what is needed for a user story to *come* *into* the sprint.
 * The Definition of Done is what is needed for a user story to *come* *out* of the sprint.
+
+Making your user stories ready is the key to incremental delivery of your done product.
 
 ### *Definition of Done*
 
@@ -26,5 +29,4 @@ It is crucial for a highly functional Scrum team to know the definition of done.
 
 ### *Definition of Ready*
 
-
-
+As with the Definition of Done, you want your Definition of Ready to be an link:https://www.vocabulary.com/dictionary/attractor[attractor] of collaboration within the Team, and involving partners. This way, you will be able to convert the _ready_ items into _done_ items. 
