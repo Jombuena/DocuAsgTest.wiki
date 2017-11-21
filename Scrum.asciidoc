@@ -70,14 +70,14 @@ is a web-based project management application that makes project collaboration e
 
 Cards are distributed by state:
 
-* To Do.
--  Backlog.
--  Breakdown.
-* Doing.
-- Plan.
-- Develop.
-- Testing.
-- Quality Control.
-* Done.
+* To Do
+- Backlog
+- Breakdown
+* Doing
+- Plan
+- Develop
+- Testing
+- Quality Control
+* Done
 
 ## link:https://github.com/Jombuena/DocuAsgTest/wiki/Artifacts[Continue to Artifacts]
