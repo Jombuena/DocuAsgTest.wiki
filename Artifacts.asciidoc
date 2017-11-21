@@ -12,4 +12,19 @@ The Spring Backlog is the set of Product Backlog items selected by the Team to b
 
 Increment is the sum of all the Product Backlog items completed during a Sprint and the value of the increments of all previous Sprints. At the end of a Sprint, the new Increment must be done. The increment must be in usable condition regardless of whether the Product Owner decides to release it.
 
-## *Definition of Done*
+## *Backlog Definitions*
+
+### *Meaning Differences*
+
+Both definitions may sound similar, yet they are essentially different:
+* The Definition of Ready is what is needed for a user story to *come* *into* the sprint.
+* The Definition of Done is what is needed for a user story to *come* *out* of the sprint.
+
+### *Definition of Done*
+
+It is crucial for a highly functional Scrum team to know the definition of done. Verifying that you and the rest of the Team understands this concept, and meets these criteria will ensure that you are delivering features that are truly done, not only in terms of functionality but in terms of quality as well.
+
+### *Definition of Ready*
+
+
+
