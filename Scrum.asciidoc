@@ -53,7 +53,7 @@ image::https://github.com/Jombuena/DocuAsgTest/blob/master/res/SprintImage.jpg[S
 # Tools
 ## Jira
 * *link:https://www.atlassian.com/software/jira[Jira]*
-Jira is a proprietary link:https://en.wikipedia.org/wiki/Issue_tracking_system[issue tracking] product, developed by Atlassian.
+Jira is a proprietary link:https://en.wikipedia.org/wiki/Issue_tracking_system[issue tracking] product, developed by Atlassian. Please go to link:working-with-jira[working with Jira] for further information.
 
 Tasks are distributed by priority:
 
