@@ -2,7 +2,7 @@ Scrum Artifacts provide key information that the Team need to be aware of for un
 
 ## *Product Backlog*
 
-Is an ordered list of everything that might be needed in the product development and is the single source of requirements for any changes to be made to the product. The Product Backlog is never complete, it evolves as the product and the environment in which it will be used evolves. Is dynamic, constantly changing to identify what the product needs to be appropriate, competitive and useful.
+Is an ordered list of everything that might be needed in the product development and is the single source of requirements for any changes to be made to the product. The Product Backlog is never complete, it evolves as the product and the environment in which it will be used evolves. Is dynamic, constantly changing to identify what the product needs to be appropriate, competitive and useful. The Product Backlog lists all features, functions, requirements, enhancements, and fixes that constitute the changes to be made to the product in future releases.
 
 ## *Sprint Backlog*
 
